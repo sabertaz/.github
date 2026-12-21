@@ -1,7 +1,7 @@
 {
   "name": "@sabertaz/github",
   "version": "1.1.1",
-  "packageManager": "pnpm@11.15.1",
+  "packageManager": "pnpm@12.30.1",
   "author": "sabertaz <sabertazimi@gmail.com>",
   "license": "MIT",
   "repository": "https://github.com/sabertaz/.github",
